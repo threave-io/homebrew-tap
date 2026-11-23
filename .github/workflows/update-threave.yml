@@ -78,6 +78,7 @@ jobs:
       - name: Install and test formula
         run: |
           brew tap threave-io/tap
+          brew trust --formula threave-io/tap/threave
           brew audit --strict --online threave-io/tap/threave
           brew install threave-io/tap/threave
           brew test threave-io/tap/threave
