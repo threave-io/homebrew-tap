@@ -1,8 +1,8 @@
 class Threave < Formula
   desc "Coordinate durable AI coding agent sessions"
   homepage "https://threave.io"
-  url "https://github.com/threave-io/threave/archive/refs/tags/v0.20.0.tar.gz"
-  sha256 "8aa0c9699960d739fa5375701de60b9a2bfb95cbe81787132697492849db301f"
+  url "https://github.com/threave-io/threave/archive/refs/tags/v0.21.0.tar.gz"
+  sha256 "465d32952f21a084b4ef123d06c19471b192452240a0f539dbc4ecd881653048"
   license "MIT"
   head "https://github.com/threave-io/threave.git", branch: "main"
 
